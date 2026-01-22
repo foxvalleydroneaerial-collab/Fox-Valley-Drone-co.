@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fox Valley Drone Aerial</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;color:#1f2937}
+header{background:#0f172a;color:#fff;padding:60px 20px;text-align:center}
+header h1{margin:0;font-size:42px}
+header p{font-size:18px;margin-top:10px}
+nav{background:#020617;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 15px;text-decoration:none;font-weight:bold}
+section{padding:60px 15%;background:#fff}
+section:nth-child(even){background:#f4f6f8}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border-radius:10px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.cta{background:#0f172a;color:#fff;text-align:center;padding:60px 20px}
+.cta button{padding:12px 25px;font-size:16px;border:none;border-radius:6px;background:#38bdf8;color:#020617;cursor:pointer}
+footer{background:#020617;color:#fff;text-align:center;padding:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Fox Valley Drone Aerial</h1>
+<p>FAA Part 107 Certified Drone Services | McHenry, Illinois</p>
+</header>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#industries">Industries</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services-grid">
+<div class="card"><h3>Aerial Photography</h3><p>High-resolution commercial aerial photos for marketing, listings, and inspections.</p></div>
+<div class="card"><h3>Aerial Video</h3><p>Cinematic drone footage for websites, social media, and advertising.</p></div>
+<div class="card"><h3>Real Estate Media</h3><p>Professional aerials for residential and commercial property listings.</p></div>
+<div class="card"><h3>Inspections</h3><p>Roof, structure, and property inspections without scaffolding or lifts.</p></div>
+<div class="card"><h3>Construction Progress</h3><p>Project tracking, progress documentation, and site visuals.</p></div>
+<div class="card"><h3>Event Coverage</h3><p>Aerial coverage for venues, weddings, and outdoor events.</p></div>
+</div>
+</section>
+
+<section id="industries">
+<h2>Industries We Serve</h2>
+<ul>
+<li>Real Estate</li>
+<li>Construction & Development</li>
+<li>Hospitality & Hotels</li>
+<li>Event Venues</li>
+<li>Golf Courses & Recreation</li>
+<li>Local Businesses</li>
+</ul>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Fox Valley Drone Aerial is a locally operated drone services business providing professional aerial photography, video, and inspection services. We are FAA Part 107 certified and fully insured, delivering compliant, safe, and high-quality drone operations for commercial clients across McHenry County and surrounding areas.</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p><strong>Name:</strong> [Your Name]</p>
+<p><strong>Email:</strong> yourname@email.com</p>
+<p><strong>Phone:</strong> (555) 123-4567</p>
+<p><strong>Service Area:</strong> McHenry, Illinois & Surrounding Areas</p>
+</section>
+
+<div class="cta">
+<h2>Ready to Elevate Your Business?</h2>
+<p>Professional drone services that make your brand stand out.</p>
+<button onclick="window.location.href='mailto:yourname@email.com'">Request a Quote</button>
+</div>
+
+<footer>
+<p>© 2026 Fox Valley Drone Aerial | FAA Part 107 Certified Drone Pilot</p>
+</footer>
+</body>
+</html>
